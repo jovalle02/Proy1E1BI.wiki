@@ -5,7 +5,7 @@
 ## Notebook
 - [Link al Notebook](https://github.com/jovalle02/Proy1E1BI/blob/main/Proy1E1Corregido.ipynb)
 
-## Conjunto de Datos despues de la etapa de entendimiento y Preparación.
+## Conjunto de datos despues de la etapa de entendimiento y Preparación.
 - [Link al conjunto de datos](https://github.com/jovalle02/Proy1E1BI/blob/main/datos_procesados_completo.xlsx)
 
 ## Resultado de las Predicciones

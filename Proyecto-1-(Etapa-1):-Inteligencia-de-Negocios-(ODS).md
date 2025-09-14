@@ -6,8 +6,8 @@ Este proyecto desarrolla un modelo de analítica de textos para clasificar autom
 ## Notebook
 - [Link al Notebook](https://github.com/jovalle02/Proy1E1BI/blob/main/Proy1E1Corregido.ipynb)
 
-## Conjunto de datos despues de la etapa de entendimiento y Preparación.
-- [Link al Conjunto de datos](https://github.com/jovalle02/Proy1E1BI/blob/main/datos_procesados_completo.xlsx)
+## Conjunto de Datos despues de la etapa de Entendimiento y Preparación.
+- [Link al Conjunto de Datos](https://github.com/jovalle02/Proy1E1BI/blob/main/datos_procesados_completo.xlsx)
 
 ## Resultado de las Predicciones
 - [Link a las Predicciones](https://github.com/jovalle02/Proy1E1BI/blob/main/resultado_predicciones.xlsx)

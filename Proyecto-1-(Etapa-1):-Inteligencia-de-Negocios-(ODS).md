@@ -1,5 +1,3 @@
-# Proyecto 1 (Etapa 1): Inteligencia de Negocios (ODS)
-
 
 ## Machine Learning Canvas
 - [Link al Canvas](https://github.com/jovalle02/Proy1E1BI/blob/main/Machine%20Learning%20Canvas%20(v1.2).pdf)

@@ -40,7 +40,7 @@ construcción del modelo, persistencia del modelo y acceso por medio de API:
 ## Sección 5. (10%) Trabajo en equipo.
 - [Link al Documento](https://github.com/jovalle02/Proy1E1BI/blob/main/docs/Trabajo%20en%20equipo.pdf)
 
-# Otros Links Entrega 2
+# Otros Entregables Etapa 2
 
 ## Conjunto de datos completo despues de augmentacion
 - [Link al Conjunto de Datos](https://github.com/jovalle02/Proy1E1BI/blob/main/docs/complete_augmented_data.csv)

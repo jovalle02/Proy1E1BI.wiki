@@ -40,6 +40,109 @@ construcción del modelo, persistencia del modelo y acceso por medio de API:
 ## Sección 5. (10%) Trabajo en equipo.
 - [Link al Documento](https://github.com/jovalle02/Proy1E1BI/blob/main/docs/Trabajo%20en%20equipo.pdf)
 
+# Guía Rápida de Ejecución – Sistema ODS Clasificador
+
+## Requisitos Previos
+
+**Hardware mínimo:**
+- CPU: 2 núcleos  
+- RAM: 4 GB  
+- Espacio libre: 2 GB  
+
+**Software necesario:**
+- Docker Desktop
+- Docker Compose
+- Sistema operativo: Windows 10/11, macOS o Linux  
+
+**Puertos usados:**
+- 8000 API (FastAPI)  
+- 8501 Interfaz (Streamlit)  
+
+---
+
+## Ejecución Paso a Paso
+
+### 1. Clonar el repositorio
+```bash
+git clone https://github.com/usuario/proyecto-ods-clasificador.git
+cd proyecto-ods-clasificador
+````
+
+Verificar que el archivo `models/model_pipeline_augmented.pkl` esté presente.
+
+### 2. Construir las imágenes Docker
+
+```bash
+docker-compose build
+```
+
+Instala dependencias, descarga corpus NLTK y copia el código fuente.
+
+### 3. Iniciar los servicios
+
+```bash
+docker-compose up -d
+```
+
+Inicia API (puerto 8000) y Streamlit (puerto 8501) en segundo plano.
+
+### 4. Verificar estado
+
+```bash
+docker-compose ps
+```
+
+Ambos contenedores deben aparecer con estado “Up”.
+
+### 5. Acceder a la aplicación
+
+* Interfaz web: [http://localhost:8501/](http://localhost:8501)
+* Documentación API: [http://localhost:8000/docs](http://localhost:8000/docs)
+
+---
+
+## Comandos Útiles
+
+**Ver logs en tiempo real:**
+
+```bash
+docker-compose logs -f
+```
+
+**Reiniciar servicios:**
+
+```bash
+docker-compose restart
+```
+
+**Detener todo:**
+
+```bash
+docker-compose down
+```
+
+**Reconstruir tras cambios:**
+
+```bash
+docker-compose build --no-cache
+docker-compose up -d
+```
+
+**Monitorear recursos:**
+
+```bash
+docker stats
+```
+
+---
+
+## Persistencia y Backup
+
+**Volúmenes persistentes:**
+
+* `./models` → modelo entrenado
+* `./logs` → registros del sistema
+
 # Otros Entregables Etapa 2
 
 ## Conjunto de datos completo despues de augmentacion

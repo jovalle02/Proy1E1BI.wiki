@@ -29,7 +29,8 @@ Este proyecto desarrolla un modelo de analítica de textos para clasificar autom
 construcción del modelo, persistencia del modelo y acceso por medio de API:
 - El desarrollo del API esta dentro del repositorio, fue desarrollada con FastAPI y las instrucciones para ejecutarlas se indicaran posteriormente.
 - [Link al Documento](https://github.com/jovalle02/Proy1E1BI/blob/main/docs/Seccion2_Proceso%20de%20automatizaci%C3%B3n%20del%20proceso%20de%20preparaci%C3%B3n%20de%20datos.pdf)
-**Nota: ** Notese que en la sección 2 nunca se pide extraer la probabilidad de ocurrencia en ninguno de los endpoints, sin embargo, en la seccion 3 si se pide esto como requerimiento, por lo tanto, para cumplir con este objetivo, se añadio un nuevo endpoint durante el desarrollo de la seccion 3 el cual extrae dichas probabilidades requeridas.
+
+**Nota:** Notese que en la sección 2 nunca se pide extraer la probabilidad de ocurrencia en ninguno de los endpoints, sin embargo, en la seccion 3 si se pide esto como requerimiento, por lo tanto, para cumplir con este objetivo, se añadio un nuevo endpoint durante el desarrollo de la seccion 3 el cual extrae dichas probabilidades requeridas.
 
 ## Sección 3. (25%) Desarrollo de la aplicación y justificación
 - El desarrollo de la aplicación esta dentro del repositorio, fue desarrollada con Streamlit y las instrucciones para ejecutarlas se indicaran posteriormente.
